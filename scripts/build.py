@@ -44,6 +44,7 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
     contact = profile.get("contact", {})
     prefs = profile.get("preferences", {})
     edu = profile.get("education", {})
+    device = profile.get("device", {})
 
     md.append(f"# Context & Profile: {name}")
     if headline:
@@ -60,6 +61,17 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
         md.append("## Education")
         md.append(f"- **{edu.get('degree', '')}**")
         md.append(f"  {edu.get('institution', '')} ({edu.get('period', '')}) | **CGPA**: {edu.get('cgpa', '')}")
+        md.append("")
+
+    # Coding Device & Hardware
+    if device:
+        md.append("## Coding Device & Hardware")
+        md.append(
+            f"- **Laptop**: {device.get('laptop', '')} ({device.get('color', '')}, {device.get('model_identifier', '')})"
+        )
+        md.append(f"- **Processor & RAM**: {device.get('chip', '')}, {device.get('ram', '')}")
+        md.append(f"- **Storage**: {device.get('storage', '')}")
+        md.append(f"- **Operating System**: {device.get('os', '')}")
         md.append("")
 
     # Contact & Links

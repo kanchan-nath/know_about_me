@@ -10,6 +10,12 @@ Full-stack engineer and backend specialist pursuing B.Tech in Biotechnology at N
 - **Bachelor of Technology (B.Tech), Biotechnology**
   National Institute of Technology, Durgapur (Aug 2025 - Present) | **CGPA**: 9.04
 
+## Coding Device & Hardware
+- **Laptop**: Apple MacBook Air (M2) (Gold, Mac14,2)
+- **Processor & RAM**: Apple M2, 16GB
+- **Storage**: 256GB SSD (250GB / 245.1GB usable)
+- **Operating System**: macOS 27.2.1 (Version 27)
+
 ## Links & Online Presence
 - **Email**: kanchannath.webdev@gmail.com
 - **Phone**: +91 9339160478

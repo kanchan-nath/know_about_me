@@ -47,6 +47,15 @@
       ],
       "coding_style": "Production-ready, highly modular, strict validation (Zod), clear separation of concerns (controller-service-repository), robust error handling and structured logging.",
       "agent_instruction": "Whenever helping me write code, tailor solutions to high-performance Node.js / TypeScript / Python backend patterns. Include proper input validation, logging, and async queue/caching considerations when relevant."
+    },
+    "device": {
+      "laptop": "Apple MacBook Air (M2)",
+      "model_identifier": "Mac14,2",
+      "color": "Gold",
+      "chip": "Apple M2",
+      "ram": "16GB",
+      "storage": "256GB SSD (250GB / 245.1GB usable)",
+      "os": "macOS 27.2.1 (Version 27)"
     }
   },
   "skills": {
