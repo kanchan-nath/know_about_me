@@ -45,6 +45,7 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
     prefs = profile.get("preferences", {})
     edu = profile.get("education", {})
     device = profile.get("device", {})
+    availability = profile.get("availability", {})
 
     md.append(f"# Context & Profile: {name}")
     if headline:
@@ -72,6 +73,15 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
         md.append(f"- **Processor & RAM**: {device.get('chip', '')}, {device.get('ram', '')}")
         md.append(f"- **Storage**: {device.get('storage', '')}")
         md.append(f"- **Operating System**: {device.get('os', '')}")
+        md.append("")
+
+    # Availability & Background Notes
+    if availability:
+        md.append("## Availability & Background Notes")
+        if availability.get("earliest_start_date"):
+            md.append(f"- **Earliest Start Date**: {availability['earliest_start_date']}")
+        if availability.get("sales_experience"):
+            md.append(f"- **Sales & Commercial Experience**: {availability['sales_experience']}")
         md.append("")
 
     # Contact & Links
@@ -130,12 +140,31 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
                 md.append(f"- **Technologies**: {', '.join(exp['skills_used'])}")
             md.append("")
 
+    # Projects Index by Ownership & Context (AI-Crawlable Summary)
+    md.append("## Project Portfolio Index (Solo vs Team vs Hackathons)")
+    team_projs = [p for p in projects if p.get("team_members")]
+    hack_projs = [p for p in projects if "Hackathon" in p.get("project_type", "") or p.get("event")]
+    solo_projs = [p for p in projects if not p.get("team_members") and "Hackathon" not in p.get("project_type", "")]
+    if solo_projs:
+        md.append(f"- **Solo Projects & Products ({len(solo_projs)})**: {', '.join(p['name'] for p in solo_projs)}")
+    if team_projs:
+        md.append(f"- **Team & Collaborative Projects ({len(team_projs)})**: {', '.join(p['name'] for p in team_projs)}")
+    if hack_projs:
+        md.append(f"- **Hackathon Builds ({len(hack_projs)})**: {', '.join(p['name'] for p in hack_projs)}")
+    md.append("")
+
     # Projects
     md.append("## Key Projects")
     for proj in projects:
-        md.append(f"### {proj.get('name')} `[{proj.get('status', 'Active')}]`")
+        ptype = proj.get("project_type", "Solo Project")
+        vis = proj.get("visibility", "Public")
+        md.append(f"### {proj.get('name')} `[{proj.get('status', 'Active')} | {ptype} | {vis}]`")
         md.append(f"*{proj.get('role', '')} ({proj.get('period', '')})*")
         md.append(f"{proj.get('summary', '')}")
+        if proj.get("event"):
+            md.append(f"- **Event / Hackathon**: {proj['event']}")
+        if proj.get("team_members"):
+            md.append(f"- **Team Members**: {', '.join(proj['team_members'])}")
         if "tech_stack" in proj:
             md.append(f"- **Tech Stack**: {', '.join(proj['tech_stack'])}")
         if "highlights" in proj:
@@ -151,19 +180,35 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
             md.append(f"- **Links**: {' | '.join(links)}")
         md.append("")
 
-    # Repositories Catalog
+    # Repositories Catalog (Organized by Collaboration & Category)
     if repositories:
         md.append(f"## GitHub Repositories Catalog ({len(repositories)} Projects)")
+        team_and_hack = [r for r in repositories if r.get("collaboration", "Solo") != "Solo"]
+        if team_and_hack:
+            md.append("### Team Collaborations & Hackathon Repositories")
+            for r in team_and_hack:
+                collab = r.get("collaboration", "Team")
+                vis = r.get("visibility", "Public")
+                lang = f" `[{r.get('language')}]`" if r.get("language") else ""
+                team = f" | Team: {', '.join(r['team_members'])}" if r.get("team_members") else ""
+                ev = f" | Event: {r['event']}" if r.get("event") else ""
+                desc = f" - {r['description']}" if r.get("description") else ""
+                md.append(f"- [{r.get('full_name', r['name'])}]({r['html_url']}) `[{collab} | {vis}]`{lang}{ev}{team}{desc}")
+            md.append("")
+
+        solo_repos = [r for r in repositories if r.get("collaboration", "Solo") == "Solo"]
         by_cat = {}
-        for r in repositories:
+        for r in solo_repos:
             cat = r.get("category", "General")
             by_cat.setdefault(cat, []).append(r)
         for cat, items in by_cat.items():
-            md.append(f"### {cat}")
+            md.append(f"### Solo Repositories — {cat}")
             for r in items:
+                vis = r.get("visibility", "Public")
                 desc = f" - {r['description']}" if r.get("description") else ""
-                lang = f" `[{r.get('language', 'Code')}]`" if r.get("language") else ""
-                md.append(f"- [{r['name']}]({r['html_url']}){lang}{desc}")
+                lang = f" `[{r.get('language')}]`" if r.get("language") else ""
+                home = f" ([Live]({r['homepage']}))" if r.get("homepage") else ""
+                md.append(f"- [{r['name']}]({r['html_url']}) `[{vis}]`{lang}{home}{desc}")
             md.append("")
 
     # Technical Writing
@@ -184,11 +229,12 @@ def build_full_profile_markdown(profile, skills, projects, experience, articles,
     return "\n".join(md)
 
 
-def build_llms_txt(profile, skills, projects):
+def build_llms_txt(profile, skills, projects, repositories=None):
     name = profile.get("name", "Developer")
     headline = profile.get("headline", "")
     summary = profile.get("summary", "")
     langs = [lang["name"] for lang in skills.get("languages", [])] if isinstance(skills.get("languages"), list) else []
+    repo_count = len(repositories) if repositories else 0
     return f"""# {name}
 > {headline}
 
@@ -203,15 +249,15 @@ Frontend: React, Next.js, Three.js
 ## Direct Context Links
 - Full Profile: context/full_profile.md
 - Skills: data/skills.json
-- Projects: data/projects.json
-- Repositories Catalog (43 Projects): data/repositories.json
+- Projects ({len(projects)} Curated): data/projects.json
+- Repositories Catalog ({repo_count} Projects): data/repositories.json
 - Experience: data/experience.json
 - Articles: data/articles.json
 - Weekly Updates: updates/weekly.md
 """
 
 
-def generate_html(profile, skills, projects, experience, articles, weekly_text):
+def generate_html(profile, skills, projects, experience, articles, weekly_text, repositories=None):
     name = profile.get("name", "Kanchan Nath")
     headline = profile.get("headline", "Full-Stack Engineer & Backend Specialist")
     summary = profile.get("summary", "")
@@ -315,8 +361,8 @@ def generate_html(profile, skills, projects, experience, articles, weekly_text):
       <div class="api-box">Full Markdown Profile: <a href="context/full_profile.md">context/full_profile.md</a></div>
       <div class="api-box">JSON Profile API: <a href="api/profile.json">api/profile.json</a></div>
       <div class="api-box">JSON Skills API: <a href="api/skills.json">api/skills.json</a></div>
-      <div class="api-box">JSON Projects API: <a href="api/projects.json">api/projects.json</a></div>
-      <div class="api-box">JSON Repositories Catalog (43 Projects): <a href="api/repositories.json">api/repositories.json</a></div>
+      <div class="api-box">JSON Projects API ({len(projects)} Curated): <a href="api/projects.json">api/projects.json</a></div>
+      <div class="api-box">JSON Repositories Catalog ({len(repositories) if repositories else 0} Projects): <a href="api/repositories.json">api/repositories.json</a></div>
       <div class="api-box">JSON All Data API: <a href="api/all.json">api/all.json</a></div>
     </div>
 
@@ -377,7 +423,7 @@ def main():
     print("✓ Created context/full_profile.md")
 
     # 2. Generate llms.txt & llms-full.txt
-    llms_txt = build_llms_txt(profile, skills, projects)
+    llms_txt = build_llms_txt(profile, skills, projects, repositories)
     with open(ROOT_DIR / "llms.txt", "w", encoding="utf-8") as f:
         f.write(llms_txt)
     with open(ROOT_DIR / "llms-full.txt", "w", encoding="utf-8") as f:
@@ -418,7 +464,7 @@ def main():
     shutil.copy(ROOT_DIR / "llms-full.txt", DIST_DIR / "llms-full.txt")
 
     # 4. Generate dist/index.html
-    html_content = generate_html(profile, skills, projects, experience, articles, weekly_text)
+    html_content = generate_html(profile, skills, projects, experience, articles, weekly_text, repositories)
     with open(DIST_DIR / "index.html", "w", encoding="utf-8") as f:
         f.write(html_content)
     print("✓ Created dist/index.html")

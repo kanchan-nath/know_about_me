@@ -37,5 +37,9 @@
     "ram": "16GB",
     "storage": "256GB SSD (250GB / 245.1GB usable)",
     "os": "macOS 27.2.1 (Version 27)"
+  },
+  "availability": {
+    "earliest_start_date": "Immediately",
+    "sales_experience": "Built and monetized StudeQ (Razorpay study plans); no offline or campus sales beyond StudeQ."
   }
 }

@@ -26,13 +26,17 @@
       "Integrated Razorpay payment gateway with verified webhooks and managed SEO and organic growth."
     ],
     "repo_url": "https://github.com/kanchan-nath/StudeQ",
-    "live_url": "https://studeq.onrender.com/"
+    "live_url": "https://studeq.onrender.com/",
+    "project_type": "Solo Product",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "nexus-reverse-proxy",
     "name": "Nexus - Zero-Dependency Reverse Proxy & API Gateway",
     "status": "Completed",
-    "role": "Core Backend Engineer",
+    "role": "Lead Backend Engineer & Architect (142 commits)",
     "period": "Aug 2026 - Sep 2026",
     "summary": "Production-grade reverse proxy and API gateway built strictly using Node.js standard library (`node:*` built-ins) without any third-party npm dependencies.",
     "tech_stack": [
@@ -44,8 +48,16 @@
       "Built a live metrics dashboard and authentication verification layer directly in native Node.js streams.",
       "Documented architectural design and performance characteristics in featured Hashnode article."
     ],
-    "repo_url": "https://github.com/kanchan-nath",
-    "live_url": "https://kanchannath.hashnode.dev/everything-i-d-normally-npm-install-building-a-reverse-proxy-from-node-s-standard-library"
+    "repo_url": "https://github.com/kanchan-nath/Nexus",
+    "live_url": "https://kanchannath.hashnode.dev/everything-i-d-normally-npm-install-building-a-reverse-proxy-from-node-s-standard-library",
+    "project_type": "Hackathon (Team)",
+    "team_members": [
+      "ashish-modak-22",
+      "saikat-codes",
+      "BiyasPal"
+    ],
+    "event": "Zero Dependency 2026 (Track C: Web & Network)",
+    "visibility": "Public"
   },
   {
     "id": "youtube-backend",
@@ -69,8 +81,12 @@
       "Implemented access and refresh token JWT authentication, video metadata caching with Redis, and live-streaming database collections.",
       "Refactored architecture from monolith towards modular microservices to optimize independent service scaling."
     ],
-    "repo_url": "https://github.com/kanchan-nath",
-    "live_url": "https://kanchannath.hashnode.dev/why-i-moved-from-monolithic-to-microservices-for-my-youtube-like-platform"
+    "repo_url": "https://github.com/kanchan-nath/Youtube-Like-Platform-Backend",
+    "live_url": "https://kanchannath.hashnode.dev/why-i-moved-from-monolithic-to-microservices-for-my-youtube-like-platform",
+    "project_type": "Solo Project",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "content-automation",
@@ -90,8 +106,12 @@
       "Automated code review extraction and blog draft generation on a scheduled cron cadence.",
       "Enabled cross-platform publishing with automated tag and markdown formatting."
     ],
-    "repo_url": "https://github.com/kanchan-nath",
-    "live_url": ""
+    "repo_url": "https://github.com/kanchan-nath/content-pipeline",
+    "live_url": "",
+    "project_type": "Solo Tooling",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "scanbeforeeat",
@@ -101,17 +121,28 @@
     "period": "2026",
     "summary": "Mobile-first Progressive Web App (PWA) that decodes complex food ingredient labels into clear, evidence-based consumer health intelligence.",
     "tech_stack": [
-      "JavaScript",
-      "PWA",
-      "HTML5",
-      "Node.js"
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "SQLite",
+      "Firebase Auth",
+      "Tesseract.js",
+      "PWA"
     ],
     "highlights": [
       "Translates cryptic food additives and chemical codes into intuitive health insights.",
       "Designed mobile-first with offline PWA support."
     ],
     "repo_url": "https://github.com/kanchan-nath/scanbeforeeat",
-    "live_url": ""
+    "live_url": "https://scanbeforeeat.onrender.com/",
+    "project_type": "Solo Product",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "know-myself",
@@ -133,7 +164,11 @@
       "Continuous deployment via GitHub Pages."
     ],
     "repo_url": "https://github.com/kanchan-nath/know_about_me",
-    "live_url": "https://kanchan-nath.github.io/know_about_me"
+    "live_url": "https://kanchan-nath.github.io/know_about_me",
+    "project_type": "Solo Tooling",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "claude-code-skills",
@@ -155,7 +190,11 @@
       "Continuous automated validation pipeline running on GitHub Actions."
     ],
     "repo_url": "https://github.com/kanchan-nath/claude-code-skills",
-    "live_url": ""
+    "live_url": "",
+    "project_type": "Solo Open Source",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "bloodbankos",
@@ -176,7 +215,11 @@
       "Implemented secure hospital administrative dashboards and donor registry management."
     ],
     "repo_url": "https://github.com/kanchan-nath/BloodBankOS",
-    "live_url": ""
+    "live_url": "",
+    "project_type": "Solo Project",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "know-your-wb",
@@ -196,7 +239,11 @@
       "Optimized for fast mobile rendering and rich multimedia discovery."
     ],
     "repo_url": "https://github.com/kanchan-nath/KnowYourWB",
-    "live_url": ""
+    "live_url": "https://knowyourwb.onrender.com/",
+    "project_type": "Solo Project",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "job-portal",
@@ -218,7 +265,11 @@
       "Integrated recruiter workflows with candidate tracking status and role filtering."
     ],
     "repo_url": "https://github.com/kanchan-nath/Job-Portal",
-    "live_url": ""
+    "live_url": "https://job-frontend-sable.vercel.app/",
+    "project_type": "Solo Project",
+    "team_members": [],
+    "event": "",
+    "visibility": "Public"
   },
   {
     "id": "nutritrack-pro",
@@ -238,6 +289,148 @@
       "Delivered complete working prototype under high-pressure hackathon deadlines."
     ],
     "repo_url": "https://github.com/kanchan-nath/NutriTrack-Pro---IEEE-HackHustle",
+    "live_url": "https://nutri-track-pro-ieee-hack-hustle.vercel.app",
+    "project_type": "Hackathon (Solo)",
+    "team_members": [],
+    "event": "IEEE HackHustle (Mar 2026)",
+    "visibility": "Public"
+  },
+  {
+    "id": "hackerrank-orchestrate",
+    "name": "Buy or Wait? AI Financial Agent (HackerRank Orchestrate)",
+    "status": "Completed / Hackathon",
+    "project_type": "Hackathon (Team)",
+    "team_members": [
+      "shlokashah",
+      "pawanajjark"
+    ],
+    "event": "HackerRank Orchestrate 24-Hour Hackathon (Sep 2026)",
+    "visibility": "Public",
+    "role": "Co-Developer (AI & Backend Logic, 17 commits)",
+    "period": "Sep 2026",
+    "summary": "AI-powered financial decision agent built in a 24-hour hackathon to evaluate whether a user can safely afford a purchase across recurring expenses, pending payments, income, and embedded message/image signals.",
+    "tech_stack": [
+      "Python",
+      "LLM Agents",
+      "Financial Reasoning Pipeline"
+    ],
+    "highlights": [
+      "Built personalized purchase-readiness recommendations (pay in full, partial, installments, wait, or skip).",
+      "Contributed stat-index hashing, payment-option sorting, and core codebase architecture with teammates shlokashah and pawanajjark."
+    ],
+    "repo_url": "https://github.com/kanchan-nath/HackerRank_Orchestrate_Hackathon",
+    "live_url": ""
+  },
+  {
+    "id": "weather-gpt-team",
+    "name": "WeatherGPT Multi-Service Platform (weather-gpt-trial)",
+    "status": "Completed / Team Collaboration",
+    "project_type": "Team Project",
+    "team_members": [
+      "ashish-modak-22",
+      "saikat-codes",
+      "BiyasPal"
+    ],
+    "event": "",
+    "visibility": "Public",
+    "role": "Primary Backend & Auth Developer (180 commits)",
+    "period": "Aug 2026 - Sep 2026",
+    "summary": "Multi-service full-stack application workspace spanning web/mobile apps and modular backend services (api, ai-service, ingestion, ml-service, notification-service, risk-engine, simulation-service, payments).",
+    "tech_stack": [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Firebase Auth",
+      "REST APIs",
+      "Microservices"
+    ],
+    "highlights": [
+      "Authored 180+ commits across backend services, Firebase authentication token verification middleware, user routes, and API controllers.",
+      "Collaborated with ashish-modak-22, saikat-codes, and BiyasPal across shared multi-service branches and PR reviews."
+    ],
+    "repo_url": "https://github.com/ashish-modak-22/weather-gpt-trial",
+    "live_url": ""
+  },
+  {
+    "id": "dorami",
+    "name": "Dorami - 24/7 AI Executive Assistant",
+    "status": "Active / Private",
+    "project_type": "Solo Product",
+    "team_members": [],
+    "event": "",
+    "visibility": "Private",
+    "role": "Creator & Full-Stack Developer",
+    "period": "Nov 2026",
+    "summary": "Autonomous personal AI executive assistant that converts informal daily schedule notes into time-blocked agendas, syncs schedules to Supabase, and sends proactive reminders over WhatsApp.",
+    "tech_stack": [
+      "TypeScript",
+      "Node.js",
+      "Supabase",
+      "WhatsApp Integration",
+      "Vitest",
+      "Render"
+    ],
+    "highlights": [
+      "Built intelligent schedule optimizer converting casual English notes into prioritized time-blocked plans with rest buffers.",
+      "Configured Supabase database migrations and deployed background reminder workflows via Render."
+    ],
+    "repo_url": "https://github.com/kanchan-nath/Dorami",
+    "live_url": ""
+  },
+  {
+    "id": "speakup-ai",
+    "name": "SpeakUp AI - Mock Interview Platform (Interview)",
+    "status": "Active / Private",
+    "project_type": "Solo Product",
+    "team_members": [],
+    "event": "",
+    "visibility": "Private",
+    "role": "Creator & Full-Stack Architect",
+    "period": "Nov 2026",
+    "summary": "Full-stack AI mock interview monorepo featuring Groq Whisper speech-to-text, real-time conversational LLM interview agents, 4 Firebase Auth flows, and a React progress dashboard.",
+    "tech_stack": [
+      "Next.js 15",
+      "React",
+      "Vite",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Socket.io",
+      "Firebase Auth",
+      "Groq Whisper"
+    ],
+    "highlights": [
+      "Structured npm workspaces monorepo across backend API, Next.js 15 landing/auth app, React/Vite dashboard, and shared TypeScript packages.",
+      "Implemented 4 Firebase authentication flows (Google, Email/Password, Magic Link, Phone OTP) and a cron-reset minute credit system."
+    ],
+    "repo_url": "https://github.com/kanchan-nath/Interview",
+    "live_url": ""
+  },
+  {
+    "id": "interactup-nexus",
+    "name": "InteractUp Nexus - National Youth Leadership Ecosystem",
+    "status": "Hackathon Build",
+    "project_type": "Hackathon (Solo)",
+    "team_members": [],
+    "event": "InteractUp Nexus National Hackathon (Nov 2026)",
+    "visibility": "Local / Hackathon",
+    "role": "Solo Full-Stack Builder",
+    "period": "Nov 2026",
+    "summary": "Full-stack Next.js 16 and Three.js web platform reimagining interactup.in with a 4-audience switcher, 3D campus constellation, Web Audio speak booth, ROI calculators, and Zod-validated API route handlers.",
+    "tech_stack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Three.js",
+      "Zod"
+    ],
+    "highlights": [
+      "Built interactive 3D WebGL Campus Constellation with raycast node selection and WCAG AA dark/light theme tokens.",
+      "Engineered Zod-validated API route handlers for public data, circle matching, proposals, speak sessions, and team auth."
+    ],
+    "repo_url": "",
     "live_url": ""
   }
 ]

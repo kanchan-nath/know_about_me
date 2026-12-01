@@ -16,6 +16,10 @@ Full-stack engineer and backend specialist pursuing B.Tech in Biotechnology at N
 - **Storage**: 256GB SSD (250GB / 245.1GB usable)
 - **Operating System**: macOS 27.2.1 (Version 27)
 
+## Availability & Background Notes
+- **Earliest Start Date**: Immediately
+- **Sales & Commercial Experience**: Built and monetized StudeQ (Razorpay study plans); no offline or campus sales beyond StudeQ.
+
 ## Links & Online Presence
 - **Email**: kanchannath.webdev@gmail.com
 - **Phone**: +91 9339160478
@@ -42,9 +46,9 @@ Full-stack engineer and backend specialist pursuing B.Tech in Biotechnology at N
 - **Python** (Intermediate) - 2 yrs
 - **HTML5 & CSS3** (Advanced) - 3 yrs
 - **SQL** (Intermediate) - 2 yrs
-- **Backend & APIs**: Node.js, Express.js, REST API Development, Zod (Schema Validation), JWT Authentication (Access & Refresh Tokens), Cookie-based Sessions, Socket.io (Real-time WebSockets & Room Messaging), Winston (Structured Logging), Rate Limiting & Helmet Security Middleware
+- **Backend & APIs**: Node.js, Express.js, REST API Development, Zod (Schema Validation), JWT Authentication (Access & Refresh Tokens), Firebase Auth, Cookie-based Sessions, Socket.io (Real-time WebSockets & Room Messaging), Winston (Structured Logging), Rate Limiting & Helmet Security Middleware
 - **Frontend & UI**: React.js, Next.js, Vite, Three.js (3D Creative Web), CSS Modules & Responsive Design, Tailwind CSS, Progressive Web Apps (PWA)
-- **Databases & ORMs**: PostgreSQL, Prisma ORM, MongoDB, Mongoose ODM, Database Schema Design & Indexing
+- **Databases & ORMs**: PostgreSQL, Supabase (PostgreSQL & Migrations), Prisma ORM, MongoDB, Mongoose ODM, Database Schema Design & Indexing
 - **Queues, Caching & DevOps**: Redis (In-Memory Caching & Pub/Sub), BullMQ (Background Queues & Jobs), FFmpeg (Video Transcoding Pipelines), Docker, CircleCI (CI/CD Pipelines with JUnit reports), Git & GitHub Version Control, Linux / Bash
 - **AI & LLMs**: LLM Model Training & Evaluation (RLHF, Accuracy, Logic, Safety), Prompt Engineering, Groq API & Fast Inference Integration, AI Agents & Model Context Protocol (MCP), RAG Concepts (PDF-based Chat & Vector Search)
 - **System Architecture**: Microservices vs Monolithic Architecture, Reverse Proxy & API Gateway (TLS termination, load balancing), Asynchronous Event-Driven Architectures, Payment Gateway Integration (Razorpay with Webhook Verification)
@@ -66,8 +70,13 @@ Trained and evaluated generative LLM models across coding, logical reasoning, an
 - Collaborated with distributed AI training cohorts under strict quality and turnaround deadlines.
 - **Technologies**: Prompt Engineering, Code Review, LLM Evaluation, Reasoning & Logic Testing
 
+## Project Portfolio Index (Solo vs Team vs Hackathons)
+- **Solo Projects & Products (11)**: StudeQ, YouTube-like Scalable Backend System, Content Automation Pipeline, ScanBeforeEat, know_about_me (Know Myself Context Hub), Claude Code Skills Library, BloodBankOS - Hospital & Donor Management Platform, KnowYourWB - Bengal Heritage Atlas, Job-Portal & JobFlux Platform, Dorami - 24/7 AI Executive Assistant, SpeakUp AI - Mock Interview Platform (Interview)
+- **Team & Collaborative Projects (3)**: Nexus - Zero-Dependency Reverse Proxy & API Gateway, Buy or Wait? AI Financial Agent (HackerRank Orchestrate), WeatherGPT Multi-Service Platform (weather-gpt-trial)
+- **Hackathon Builds (4)**: Nexus - Zero-Dependency Reverse Proxy & API Gateway, NutriTrack Pro (IEEE HackHustle), Buy or Wait? AI Financial Agent (HackerRank Orchestrate), InteractUp Nexus - National Youth Leadership Ecosystem
+
 ## Key Projects
-### StudeQ `[Active / Live]`
+### StudeQ `[Active / Live | Solo Product | Public]`
 *Founder & Full Stack Developer (Feb 2026 - Present)*
 AI-backed full-stack study platform for students featuring intelligent note taking, automated quizzes, flashcards, and PDF-based chat. Serves over 100 active users.
 - **Tech Stack**: Next.js, React.js, Node.js, Express.js, PostgreSQL, Prisma, MongoDB, Mongoose, Redis, BullMQ, Razorpay
@@ -78,17 +87,19 @@ AI-backed full-stack study platform for students featuring intelligent note taki
   - Integrated Razorpay payment gateway with verified webhooks and managed SEO and organic growth.
 - **Links**: [Code Repo](https://github.com/kanchan-nath/StudeQ) | [Live Link](https://studeq.onrender.com/)
 
-### Nexus - Zero-Dependency Reverse Proxy & API Gateway `[Completed]`
-*Core Backend Engineer (Aug 2026 - Sep 2026)*
+### Nexus - Zero-Dependency Reverse Proxy & API Gateway `[Completed | Hackathon (Team) | Public]`
+*Lead Backend Engineer & Architect (142 commits) (Aug 2026 - Sep 2026)*
 Production-grade reverse proxy and API gateway built strictly using Node.js standard library (`node:*` built-ins) without any third-party npm dependencies.
+- **Event / Hackathon**: Zero Dependency 2026 (Track C: Web & Network)
+- **Team Members**: ashish-modak-22, saikat-codes, BiyasPal
 - **Tech Stack**: Node.js (`node:http`, `node:tls`, `node:crypto`), JavaScript
 - **Key Highlights**:
   - Implemented TLS termination, dynamic path routing, health checks, round-robin load balancing, and rate limiting with zero external dependencies.
   - Built a live metrics dashboard and authentication verification layer directly in native Node.js streams.
   - Documented architectural design and performance characteristics in featured Hashnode article.
-- **Links**: [Code Repo](https://github.com/kanchan-nath) | [Live Link](https://kanchannath.hashnode.dev/everything-i-d-normally-npm-install-building-a-reverse-proxy-from-node-s-standard-library)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/Nexus) | [Live Link](https://kanchannath.hashnode.dev/everything-i-d-normally-npm-install-building-a-reverse-proxy-from-node-s-standard-library)
 
-### YouTube-like Scalable Backend System `[Completed]`
+### YouTube-like Scalable Backend System `[Completed | Solo Project | Public]`
 *Backend Architect (Jan 2026 - Feb 2026)*
 Highly scalable video platform backend supporting video upload, transcoding, streaming schemas, and real-time user engagement.
 - **Tech Stack**: Node.js, Express.js, MongoDB, Redis, BullMQ, FFmpeg, Cloudinary, JWT
@@ -96,27 +107,27 @@ Highly scalable video platform backend supporting video upload, transcoding, str
   - Engineered asynchronous video processing pipeline with BullMQ + FFmpeg for automatic multi-resolution transcoding (240p to 1080p).
   - Implemented access and refresh token JWT authentication, video metadata caching with Redis, and live-streaming database collections.
   - Refactored architecture from monolith towards modular microservices to optimize independent service scaling.
-- **Links**: [Code Repo](https://github.com/kanchan-nath) | [Live Link](https://kanchannath.hashnode.dev/why-i-moved-from-monolithic-to-microservices-for-my-youtube-like-platform)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/Youtube-Like-Platform-Backend) | [Live Link](https://kanchannath.hashnode.dev/why-i-moved-from-monolithic-to-microservices-for-my-youtube-like-platform)
 
-### Content Automation Pipeline `[Completed]`
+### Content Automation Pipeline `[Completed | Solo Tooling | Public]`
 *Developer (May 2026)*
 Autonomous publishing pipeline that extracts code changes from GitHub, performs analysis via Groq LLM API, and publishes technical articles to Hashnode and Dev.to.
 - **Tech Stack**: Node.js, Groq API, Hashnode API, Dev.to API, Cron Jobs
 - **Key Highlights**:
   - Automated code review extraction and blog draft generation on a scheduled cron cadence.
   - Enabled cross-platform publishing with automated tag and markdown formatting.
-- **Links**: [Code Repo](https://github.com/kanchan-nath)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/content-pipeline)
 
-### ScanBeforeEat `[Active]`
+### ScanBeforeEat `[Active | Solo Product | Public]`
 *Full-Stack Developer (2026)*
 Mobile-first Progressive Web App (PWA) that decodes complex food ingredient labels into clear, evidence-based consumer health intelligence.
-- **Tech Stack**: JavaScript, PWA, HTML5, Node.js
+- **Tech Stack**: Next.js, React, TypeScript, Tailwind CSS, Node.js, Express.js, PostgreSQL, SQLite, Firebase Auth, Tesseract.js, PWA
 - **Key Highlights**:
   - Translates cryptic food additives and chemical codes into intuitive health insights.
   - Designed mobile-first with offline PWA support.
-- **Links**: [Code Repo](https://github.com/kanchan-nath/scanbeforeeat)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/scanbeforeeat) | [Live Link](https://scanbeforeeat.onrender.com/)
 
-### know_about_me (Know Myself Context Hub) `[Active]`
+### know_about_me (Know Myself Context Hub) `[Active | Solo Tooling | Public]`
 *Creator & Maintainer (Nov 2026 - Present)*
 Single source of truth multi-agent context hub and MCP server connecting personal developer background, skills, and weekly updates across Claude, ChatGPT, Cursor, and Antigravity.
 - **Tech Stack**: Python, FastMCP, GitHub Actions, JSON / Markdown, GitHub Pages
@@ -126,7 +137,7 @@ Single source of truth multi-agent context hub and MCP server connecting persona
   - Continuous deployment via GitHub Pages.
 - **Links**: [Code Repo](https://github.com/kanchan-nath/know_about_me) | [Live Link](https://kanchan-nath.github.io/know_about_me)
 
-### Claude Code Skills Library `[Active / Open Source]`
+### Claude Code Skills Library `[Active / Open Source | Solo Open Source | Public]`
 *Author & Maintainer (Jun 2026 - Present)*
 Comprehensive production AI agent skills library (425+ skills) designed for Claude Code, Antigravity, and autonomous agent frameworks with automated CI validation and synchronization.
 - **Tech Stack**: Python, Bash, GitHub Actions, Markdown, CI/CD
@@ -136,7 +147,7 @@ Comprehensive production AI agent skills library (425+ skills) designed for Clau
   - Continuous automated validation pipeline running on GitHub Actions.
 - **Links**: [Code Repo](https://github.com/kanchan-nath/claude-code-skills)
 
-### BloodBankOS - Hospital & Donor Management Platform `[Completed]`
+### BloodBankOS - Hospital & Donor Management Platform `[Completed | Solo Project | Public]`
 *Full Stack Developer (Oct 2026)*
 Full-stack healthcare operations platform managing real-time blood inventory, emergency donor matching, and hospital allocation workflows.
 - **Tech Stack**: Node.js, Express.js, MongoDB, EJS, Tailwind CSS
@@ -145,86 +156,152 @@ Full-stack healthcare operations platform managing real-time blood inventory, em
   - Implemented secure hospital administrative dashboards and donor registry management.
 - **Links**: [Code Repo](https://github.com/kanchan-nath/BloodBankOS)
 
-### KnowYourWB - Bengal Heritage Atlas `[Active]`
+### KnowYourWB - Bengal Heritage Atlas `[Active | Solo Project | Public]`
 *Creator & Developer (Oct 2026 - Present)*
 Interactive cultural and historical heritage exploration portal celebrating monuments, history, and geographical diversity of West Bengal.
 - **Tech Stack**: JavaScript, HTML5, CSS3, Leaflet / Maps API
 - **Key Highlights**:
   - Interactive geospatial atlas detailing districts, historical landmarks, festivals, and cultural heritage of Bengal.
   - Optimized for fast mobile rendering and rich multimedia discovery.
-- **Links**: [Code Repo](https://github.com/kanchan-nath/KnowYourWB)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/KnowYourWB) | [Live Link](https://knowyourwb.onrender.com/)
 
-### Job-Portal & JobFlux Platform `[Completed]`
+### Job-Portal & JobFlux Platform `[Completed | Solo Project | Public]`
 *Full Stack Engineer (Feb 2026 - Mar 2026)*
 Production-ready full-stack job board connecting tech talent with employers, featuring candidate application pipelines, role filtering, and recruiter dashboards.
 - **Tech Stack**: Node.js, Express.js, React.js, MongoDB, Tailwind CSS, JWT
 - **Key Highlights**:
   - Engineered REST APIs for job postings, application submissions, and resume handling.
   - Integrated recruiter workflows with candidate tracking status and role filtering.
-- **Links**: [Code Repo](https://github.com/kanchan-nath/Job-Portal)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/Job-Portal) | [Live Link](https://job-frontend-sable.vercel.app/)
 
-### NutriTrack Pro (IEEE HackHustle) `[Completed / Hackathon]`
+### NutriTrack Pro (IEEE HackHustle) `[Completed / Hackathon | Hackathon (Solo) | Public]`
 *Team Lead & Backend Developer (Mar 2026)*
 Smart nutrition and dietary tracking web application developed during IEEE HackHustle for personalized health analytics.
+- **Event / Hackathon**: IEEE HackHustle (Mar 2026)
 - **Tech Stack**: JavaScript, Node.js, Express.js, Nutrition APIs
 - **Key Highlights**:
   - Built macronutrient breakdown calculators and automated dietary suggestion pipelines.
   - Delivered complete working prototype under high-pressure hackathon deadlines.
-- **Links**: [Code Repo](https://github.com/kanchan-nath/NutriTrack-Pro---IEEE-HackHustle)
+- **Links**: [Code Repo](https://github.com/kanchan-nath/NutriTrack-Pro---IEEE-HackHustle) | [Live Link](https://nutri-track-pro-ieee-hack-hustle.vercel.app)
 
-## GitHub Repositories Catalog (43 Projects)
-### Backend Systems, APIs & Infrastructure
-- [Authentication](https://github.com/kanchan-nath/Authentication) `[JavaScript]`
-- [Authenticator-Form](https://github.com/kanchan-nath/Authenticator-Form) `[TypeScript]` - A simple, reusable authentication form built for web applications. This form supports user login, registration, and password recovery features with clean UI and responsive design.
-- [job_backend](https://github.com/kanchan-nath/job_backend) `[JavaScript]`
-- [Nexus](https://github.com/kanchan-nath/Nexus) `[JavaScript]` - A production grade reverse proxy / API gateway built with zero third party runtime dependencies — only Node.js built-ins (node:*). Built for Zero Dependency 2026, Track C (Web & Network).
-- [nexus-gateway](https://github.com/kanchan-nath/nexus-gateway) `[JavaScript]` - This is a trial based project.
-- [nexus-trial](https://github.com/kanchan-nath/nexus-trial) `[JavaScript]`
-- [url-shortner](https://github.com/kanchan-nath/url-shortner) `[JavaScript]`
-- [Youtube-Like-Platform-Backend](https://github.com/kanchan-nath/Youtube-Like-Platform-Backend) `[JavaScript]` - A production-grade backend system for video streaming and content management.
+### Buy or Wait? AI Financial Agent (HackerRank Orchestrate) `[Completed / Hackathon | Hackathon (Team) | Public]`
+*Co-Developer (AI & Backend Logic, 17 commits) (Sep 2026)*
+AI-powered financial decision agent built in a 24-hour hackathon to evaluate whether a user can safely afford a purchase across recurring expenses, pending payments, income, and embedded message/image signals.
+- **Event / Hackathon**: HackerRank Orchestrate 24-Hour Hackathon (Sep 2026)
+- **Team Members**: shlokashah, pawanajjark
+- **Tech Stack**: Python, LLM Agents, Financial Reasoning Pipeline
+- **Key Highlights**:
+  - Built personalized purchase-readiness recommendations (pay in full, partial, installments, wait, or skip).
+  - Contributed stat-index hashing, payment-option sorting, and core codebase architecture with teammates shlokashah and pawanajjark.
+- **Links**: [Code Repo](https://github.com/kanchan-nath/HackerRank_Orchestrate_Hackathon)
 
-### AI, Agents & Tooling
-- [Automation](https://github.com/kanchan-nath/Automation) `[Python]`
-- [claude-code-skills](https://github.com/kanchan-nath/claude-code-skills) `[Python]` - This section will crate various claude code usable Skill.md files
-- [claude-memory-extension](https://github.com/kanchan-nath/claude-memory-extension) `[JavaScript]` - Contribute to it to make it more scalable and help others, Thank You!!
-- [content-pipeline](https://github.com/kanchan-nath/content-pipeline) `[JavaScript]`
-- [weather-gpt-trial](https://github.com/kanchan-nath/weather-gpt-trial) `[JavaScript]`
+### WeatherGPT Multi-Service Platform (weather-gpt-trial) `[Completed / Team Collaboration | Team Project | Public]`
+*Primary Backend & Auth Developer (180 commits) (Aug 2026 - Sep 2026)*
+Multi-service full-stack application workspace spanning web/mobile apps and modular backend services (api, ai-service, ingestion, ml-service, notification-service, risk-engine, simulation-service, payments).
+- **Team Members**: ashish-modak-22, saikat-codes, BiyasPal
+- **Tech Stack**: JavaScript, Node.js, Express.js, Firebase Auth, REST APIs, Microservices
+- **Key Highlights**:
+  - Authored 180+ commits across backend services, Firebase authentication token verification middleware, user routes, and API controllers.
+  - Collaborated with ashish-modak-22, saikat-codes, and BiyasPal across shared multi-service branches and PR reviews.
+- **Links**: [Code Repo](https://github.com/ashish-modak-22/weather-gpt-trial)
 
-### Productivity, Portfolios & Frontend
-- [Axios-API-Fetching](https://github.com/kanchan-nath/Axios-API-Fetching) `[JavaScript]`
-- [Dashboard](https://github.com/kanchan-nath/Dashboard) `[TypeScript]` - An interactive dashboard-style personal portfolio designed to showcase my development skills, project stats, and tech stack in a clean, modern layout.
-- [demo-portfolio](https://github.com/kanchan-nath/demo-portfolio) `[TypeScript]` - Welcome to my personal portfolio website! This project showcases my skills, projects, resume, and ways to contact me. It’s built to highlight my professional work and creative capabilities as a [Your Profession – e.g., Web Developer, UI/UX Designer, Software Engineer].
-- [From-Validation](https://github.com/kanchan-nath/From-Validation) `[TypeScript]` - A simple and user-friendly form with client-side validation. This project demonstrates how to validate form inputs using custom JavaScript rules or HTML5 constraints, ensuring a better user experience and data accuracy.
-- [kanchan-nath](https://github.com/kanchan-nath/kanchan-nath) `[Markdown]` - README
-- [kanchan-nath.github.io](https://github.com/kanchan-nath/kanchan-nath.github.io) `[HTML]`
-- [know_about_me](https://github.com/kanchan-nath/know_about_me) `[Python]`
-- [landing-page-assignment](https://github.com/kanchan-nath/landing-page-assignment) `[JavaScript]`
-- [no_name](https://github.com/kanchan-nath/no_name) `[Markdown]`
-- [Real_Time-Weather-App](https://github.com/kanchan-nath/Real_Time-Weather-App) `[JavaScript]`
-- [Smart-Study-Scheduler-App](https://github.com/kanchan-nath/Smart-Study-Scheduler-App) `[TypeScript]`
-- [Stripe-Clone](https://github.com/kanchan-nath/Stripe-Clone) `[HTML]` - A responsive and animated Stripe-like landing page built using HTML, CSS, and JavaScript. This project focuses on mimicking the smooth, modern design and UX experience of the original Stripe homepage.
-- [Voice-Cooking-Assiatance](https://github.com/kanchan-nath/Voice-Cooking-Assiatance) `[TypeScript]`
-- [Weather-APP](https://github.com/kanchan-nath/Weather-APP) `[TypeScript]`
+### Dorami - 24/7 AI Executive Assistant `[Active / Private | Solo Product | Private]`
+*Creator & Full-Stack Developer (Nov 2026)*
+Autonomous personal AI executive assistant that converts informal daily schedule notes into time-blocked agendas, syncs schedules to Supabase, and sends proactive reminders over WhatsApp.
+- **Tech Stack**: TypeScript, Node.js, Supabase, WhatsApp Integration, Vitest, Render
+- **Key Highlights**:
+  - Built intelligent schedule optimizer converting casual English notes into prioritized time-blocked plans with rest buffers.
+  - Configured Supabase database migrations and deployed background reminder workflows via Render.
+- **Links**: [Code Repo](https://github.com/kanchan-nath/Dorami)
 
-### Full-Stack Web Applications
-- [BloodBankOS](https://github.com/kanchan-nath/BloodBankOS) `[EJS]`
-- [Job-Portal](https://github.com/kanchan-nath/Job-Portal) `[JavaScript]` - Production Ready Job Portal
-- [jobflux](https://github.com/kanchan-nath/jobflux) `[JavaScript]`
-- [job_frontend](https://github.com/kanchan-nath/job_frontend) `[JavaScript]`
-- [KnowYourWB](https://github.com/kanchan-nath/KnowYourWB) `[JavaScript]` - Bengal Heritage Atlas — Discover the Heritage of West Bengal
-- [Mern-Learning-Phase](https://github.com/kanchan-nath/Mern-Learning-Phase) `[JavaScript]`
-- [mern-task-manager](https://github.com/kanchan-nath/mern-task-manager) `[JavaScript]`
-- [Movie-Website](https://github.com/kanchan-nath/Movie-Website) `[JavaScript]` - Movie Website Using React | Axios Package | API Fetching | Frontend
-- [Resturent](https://github.com/kanchan-nath/Resturent) `[JavaScript]` - A modern, responsive restaurant website built using **React v19**. This project showcases a beautiful UI for a restaurant, featuring menu pages, online reservations, and more.
-- [scanbeforeeat](https://github.com/kanchan-nath/scanbeforeeat) `[JavaScript]` - ScanBeforeEat is a mobile-first Progressive Web Application (PWA) that translates complex food-package ingredient labels into understandable, evidence-aware consumer health intelligence.
-- [StudeQ](https://github.com/kanchan-nath/StudeQ) `[Markdown]` - StudeQ helps students study smarter with AI generated quizzes, flashcards, notes, and personalised timetables.
+### SpeakUp AI - Mock Interview Platform (Interview) `[Active / Private | Solo Product | Private]`
+*Creator & Full-Stack Architect (Nov 2026)*
+Full-stack AI mock interview monorepo featuring Groq Whisper speech-to-text, real-time conversational LLM interview agents, 4 Firebase Auth flows, and a React progress dashboard.
+- **Tech Stack**: Next.js 15, React, Vite, TypeScript, Node.js, Express.js, MongoDB, Socket.io, Firebase Auth, Groq Whisper
+- **Key Highlights**:
+  - Structured npm workspaces monorepo across backend API, Next.js 15 landing/auth app, React/Vite dashboard, and shared TypeScript packages.
+  - Implemented 4 Firebase authentication flows (Google, Email/Password, Magic Link, Phone OTP) and a cron-reset minute credit system.
+- **Links**: [Code Repo](https://github.com/kanchan-nath/Interview)
 
-### Biotech, Science & Hackathons
-- [C-Programs](https://github.com/kanchan-nath/C-Programs) `[C]`
-- [HackerRank_Orchestrate_Hackathon](https://github.com/kanchan-nath/HackerRank_Orchestrate_Hackathon) `[Python]`
-- [numpy-notes](https://github.com/kanchan-nath/numpy-notes) `[Jupyter Notebook]` - This is a Numpy Notes Repo
-- [NutriTrack-Pro---IEEE-HackHustle](https://github.com/kanchan-nath/NutriTrack-Pro---IEEE-HackHustle) `[JavaScript]` - NutriTrack Pro - IEEE HackHustle
-- [PhenoScan](https://github.com/kanchan-nath/PhenoScan) `[Markdown]`
+### InteractUp Nexus - National Youth Leadership Ecosystem `[Hackathon Build | Hackathon (Solo) | Local / Hackathon]`
+*Solo Full-Stack Builder (Nov 2026)*
+Full-stack Next.js 16 and Three.js web platform reimagining interactup.in with a 4-audience switcher, 3D campus constellation, Web Audio speak booth, ROI calculators, and Zod-validated API route handlers.
+- **Event / Hackathon**: InteractUp Nexus National Hackathon (Nov 2026)
+- **Tech Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS v4, Three.js, Zod
+- **Key Highlights**:
+  - Built interactive 3D WebGL Campus Constellation with raycast node selection and WCAG AA dark/light theme tokens.
+  - Engineered Zod-validated API route handlers for public data, circle matching, proposals, speak sessions, and team auth.
+
+## GitHub Repositories Catalog (58 Projects)
+### Team Collaborations & Hackathon Repositories
+- [kanchan-nath/evolvere](https://github.com/kanchan-nath/evolvere) `[Contributed Fork (Team) | Public]` `[CSS]` | Team: falcon0124, Maheshgoud6181
+- [kanchan-nath/NutriTrack-Pro---IEEE-HackHustle](https://github.com/kanchan-nath/NutriTrack-Pro---IEEE-HackHustle) `[Hackathon (Solo) | Public]` `[JavaScript]` | Event: IEEE HackHustle (Mar 2026) - NutriTrack Pro - IEEE HackHustle
+- [kanchan-nath/HackerRank_Orchestrate_Hackathon](https://github.com/kanchan-nath/HackerRank_Orchestrate_Hackathon) `[Hackathon (Team) | Public]` `[Python]` | Event: HackerRank Orchestrate 24-Hour Hackathon (Sep 2026) | Team: shlokashah, pawanajjark - Buy or Wait? AI financial decision agent built for HackerRank Orchestrate 24-hour hackathon.
+- [kanchan-nath/Nexus](https://github.com/kanchan-nath/Nexus) `[Hackathon (Team) | Public]` `[JavaScript]` | Event: Zero Dependency 2026 (Track C: Web & Network) | Team: ashish-modak-22, saikat-codes, BiyasPal - A production grade reverse proxy / API gateway built with zero third party runtime dependencies — only Node.js built-ins (node:*). Built for Zero Dependency 2026, Track C (Web & Network).
+- [kanchan-nath/nexus-gateway](https://github.com/kanchan-nath/nexus-gateway) `[Hackathon (Team) | Public]` `[JavaScript]` | Event: Zero Dependency 2026 (Track C: Web & Network) | Team: ashish-modak-22, saikat-codes, BiyasPal - This is a trial based project.
+- [ashish-modak-22/weather-gpt-trial](https://github.com/ashish-modak-22/weather-gpt-trial) `[Team | Public]` `[JavaScript]` | Team: ashish-modak-22, saikat-codes, BiyasPal - Multi-service full-stack platform with modular API, AI, ML, notification, risk, and payment services.
+- [kanchan-nath/weather-gpt-trial](https://github.com/kanchan-nath/weather-gpt-trial) `[Team | Public]` `[JavaScript]` | Team: ashish-modak-22, saikat-codes, BiyasPal - Multi-service full-stack platform with modular API, AI, ML, notification, risk, and payment services.
+
+### Solo Repositories — Backend Systems, APIs & Infrastructure
+- [Authentication](https://github.com/kanchan-nath/Authentication) `[Public]` `[JavaScript]` ([Live](https://authentication-seven-wine.vercel.app))
+- [Authenticator-Form](https://github.com/kanchan-nath/Authenticator-Form) `[Public]` `[TypeScript]` ([Live](https://kanchan-authenticator-app.netlify.app/)) - A simple, reusable authentication form built for web applications. This form supports user login, registration, and password recovery features with clean UI and responsive design.
+- [job_backend](https://github.com/kanchan-nath/job_backend) `[Public]` `[JavaScript]` ([Live](https://job-backend-orcin-omega.vercel.app))
+- [landing-page-assignment-backend](https://github.com/kanchan-nath/landing-page-assignment-backend) `[Private]` `[JavaScript]` ([Live](https://landing-page-assignment-backend.vercel.app))
+- [nexus-trial](https://github.com/kanchan-nath/nexus-trial) `[Public]` `[JavaScript]`
+- [url-shortner](https://github.com/kanchan-nath/url-shortner) `[Public]` `[JavaScript]`
+- [Youtube-Like-Platform-Backend](https://github.com/kanchan-nath/Youtube-Like-Platform-Backend) `[Public]` `[JavaScript]` - A production-grade backend system for video streaming and content management.
+
+### Solo Repositories — AI, Agents & Tooling
+- [Automation](https://github.com/kanchan-nath/Automation) `[Public]` `[Python]`
+- [claude-code-skills](https://github.com/kanchan-nath/claude-code-skills) `[Public]` `[Python]` - This section will crate various claude code usable Skill.md files
+- [claude-memory-extension](https://github.com/kanchan-nath/claude-memory-extension) `[Public]` `[JavaScript]` - Contribute to it to make it more scalable and help others, Thank You!!
+- [claude-memory-extension-local-backup](https://github.com/kanchan-nath/claude-memory-extension-local-backup) `[Private]` `[JavaScript]`
+- [content-pipeline](https://github.com/kanchan-nath/content-pipeline) `[Public]` `[JavaScript]`
+- [Dorami](https://github.com/kanchan-nath/Dorami) `[Private]` `[TypeScript]` - 24/7 AI Executive Assistant with WhatsApp Integration, Supabase schedule sync, and Render background automation.
+- [Know_Myself](https://github.com/kanchan-nath/Know_Myself) `[Private]` `[Python]`
+- [n8n_workflow](https://github.com/kanchan-nath/n8n_workflow) `[Private]` `[Dockerfile]`
+
+### Solo Repositories — Productivity, Portfolios & Frontend
+- [Axios-API-Fetching](https://github.com/kanchan-nath/Axios-API-Fetching) `[Public]` `[JavaScript]`
+- [Dashboard](https://github.com/kanchan-nath/Dashboard) `[Public]` `[TypeScript]` ([Live](https://kanchan-dashboard.netlify.app/)) - An interactive dashboard-style personal portfolio designed to showcase my development skills, project stats, and tech stack in a clean, modern layout.
+- [demo-portfolio](https://github.com/kanchan-nath/demo-portfolio) `[Public]` `[TypeScript]` - Welcome to my personal portfolio website! This project showcases my skills, projects, resume, and ways to contact me. It’s built to highlight my professional work and creative capabilities as a [Your Profession – e.g., Web Developer, UI/UX Designer, Software Engineer].
+- [From-Validation](https://github.com/kanchan-nath/From-Validation) `[Public]` `[TypeScript]` ([Live](https://kanchan-authenticator-form.netlify.app/)) - A simple and user-friendly form with client-side validation. This project demonstrates how to validate form inputs using custom JavaScript rules or HTML5 constraints, ensuring a better user experience and data accuracy.
+- [kanchan-nath](https://github.com/kanchan-nath/kanchan-nath) `[Public]` `[Markdown]` - README
+- [kanchan-nath.github.io](https://github.com/kanchan-nath/kanchan-nath.github.io) `[Public]` `[HTML]` ([Live](https://kanchan-nath.github.io/))
+- [know_about_me](https://github.com/kanchan-nath/know_about_me) `[Public]` `[Python]`
+- [landing-page-assignment](https://github.com/kanchan-nath/landing-page-assignment) `[Public]` `[JavaScript]` ([Live](https://landing-page-assignment-kanchan.vercel.app/))
+- [no_name](https://github.com/kanchan-nath/no_name) `[Public]` `[Markdown]`
+- [portfolio](https://github.com/kanchan-nath/portfolio) `[Private]` `[TypeScript]`
+- [rawCode](https://github.com/kanchan-nath/rawCode) `[Private]` `[HTML]`
+- [Real_Time-Weather-App](https://github.com/kanchan-nath/Real_Time-Weather-App) `[Public]` `[JavaScript]` ([Live](https://kanchan-weather.netlify.app/))
+- [Smart-Study-Scheduler-App](https://github.com/kanchan-nath/Smart-Study-Scheduler-App) `[Public]` `[TypeScript]`
+- [Stripe-Clone](https://github.com/kanchan-nath/Stripe-Clone) `[Public]` `[HTML]` ([Live](https://kanchan-stripeclone.netlify.app)) - A responsive and animated Stripe-like landing page built using HTML, CSS, and JavaScript. This project focuses on mimicking the smooth, modern design and UX experience of the original Stripe homepage.
+- [temp-coding](https://github.com/kanchan-nath/temp-coding) `[Private]` `[TypeScript]`
+- [Voice-Cooking-Assiatance](https://github.com/kanchan-nath/Voice-Cooking-Assiatance) `[Public]` `[TypeScript]`
+- [Weather-APP](https://github.com/kanchan-nath/Weather-APP) `[Public]` `[TypeScript]`
+
+### Solo Repositories — Full-Stack Web Applications
+- [BloodBankOS](https://github.com/kanchan-nath/BloodBankOS) `[Public]` `[EJS]`
+- [Due](https://github.com/kanchan-nath/Due) `[Private]`
+- [GyanPeCode](https://github.com/kanchan-nath/GyanPeCode) `[Private]` `[C]` - GyanPeCode
+- [Interview](https://github.com/kanchan-nath/Interview) `[Private]` `[HTML]` - SpeakUp AI mock interview monorepo (Next.js 15, Express, MongoDB, Socket.io, Groq Whisper, Firebase Auth).
+- [Job-Portal](https://github.com/kanchan-nath/Job-Portal) `[Public]` `[JavaScript]` ([Live](https://job-frontend-sable.vercel.app/)) - Production Ready Job Portal
+- [job_frontend](https://github.com/kanchan-nath/job_frontend) `[Public]` `[JavaScript]` ([Live](https://job-frontend-sable.vercel.app))
+- [jobflux](https://github.com/kanchan-nath/jobflux) `[Public]` `[JavaScript]` ([Live](https://jobflux-dusky.vercel.app))
+- [KnowYourWB](https://github.com/kanchan-nath/KnowYourWB) `[Public]` `[JavaScript]` ([Live](https://knowyourwb.onrender.com/)) - Bengal Heritage Atlas — Discover the Heritage of West Bengal
+- [Mern-Learning-Phase](https://github.com/kanchan-nath/Mern-Learning-Phase) `[Public]` `[JavaScript]`
+- [mern-task-manager](https://github.com/kanchan-nath/mern-task-manager) `[Public]` `[JavaScript]`
+- [Movie-Website](https://github.com/kanchan-nath/Movie-Website) `[Public]` `[JavaScript]` ([Live](https://kanchan-movie.netlify.app/)) - Movie Website Using React | Axios Package | API Fetching | Frontend
+- [Resturent](https://github.com/kanchan-nath/Resturent) `[Public]` `[JavaScript]` ([Live](https://kanchan-resturent.netlify.app/)) - A modern, responsive restaurant website built using **React v19**. This project showcases a beautiful UI for a restaurant, featuring menu pages, online reservations, and more.
+- [scanbeforeeat](https://github.com/kanchan-nath/scanbeforeeat) `[Public]` `[HTML]` ([Live](https://scanbeforeeat.onrender.com/)) - An open-source food ingredient toxicology and additive intelligence platform translating complex food package labels into transparent, evidence-aware nutritional health guidance.
+- [StudeQ](https://github.com/kanchan-nath/StudeQ) `[Public]` `[Markdown]` ([Live](https://studeq.onrender.com/)) - StudeQ helps students study smarter with AI generated quizzes, flashcards, notes, and personalised timetables.
+- [StudeQ-App](https://github.com/kanchan-nath/StudeQ-App) `[Public]` `[HTML]` ([Live](https://studeq.onrender.com))
+
+### Solo Repositories — Biotech, Science & Hackathons
+- [C-Programs](https://github.com/kanchan-nath/C-Programs) `[Public]` `[C]`
+- [Nit-Durgapur](https://github.com/kanchan-nath/Nit-Durgapur) `[Public]`
+- [numpy-notes](https://github.com/kanchan-nath/numpy-notes) `[Public]` `[Jupyter Notebook]` - This is a Numpy Notes Repo
+- [PhenoScan](https://github.com/kanchan-nath/PhenoScan) `[Public]` `[Markdown]`
 
 ## Published Technical Articles & Deep Dives
 - [Everything I'd Normally npm Install: Building a Reverse Proxy From Node's Standard Library](https://kanchannath.hashnode.dev/everything-i-d-normally-npm-install-building-a-reverse-proxy-from-node-s-standard-library) (Sep 2026)

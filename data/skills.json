@@ -12,6 +12,7 @@
     "REST API Development",
     "Zod (Schema Validation)",
     "JWT Authentication (Access & Refresh Tokens)",
+    "Firebase Auth",
     "Cookie-based Sessions",
     "Socket.io (Real-time WebSockets & Room Messaging)",
     "Winston (Structured Logging)",
@@ -28,6 +29,7 @@
   ],
   "databases_and_orms": [
     "PostgreSQL",
+    "Supabase (PostgreSQL & Migrations)",
     "Prisma ORM",
     "MongoDB",
     "Mongoose ODM",
