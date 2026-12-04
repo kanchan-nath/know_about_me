@@ -59,5 +59,38 @@
   "availability": {
     "earliest_start_date": "Immediately",
     "sales_experience": "Built and monetized StudeQ (Razorpay study plans); no offline or campus sales beyond StudeQ."
-  }
+  },
+  "achievements": [
+    {
+      "title": "50K+ LinkedIn Impressions Milestone",
+      "date": "2026-12-04",
+      "period": "2025-10-31 to 2026-12-04 (400 days)",
+      "metrics": {
+        "impressions": 50534,
+        "growth_vs_prior_400_days": "+3,212%",
+        "out_of_network_discovery_pct": 77,
+        "total_followers": 952,
+        "new_followers_gained": 594,
+        "top_audience_companies": [
+          "Amazon (8%)",
+          "Microsoft (4%)",
+          "Apple (3%)",
+          "Google (2%)",
+          "Tata Consultancy Services (2%)",
+          "Flipkart (1%)"
+        ],
+        "top_audience_roles": [
+          "Software Engineer (33%)",
+          "Full Stack Engineer (3%)",
+          "Founder (2%)"
+        ],
+        "top_content_locations": [
+          "Greater Bengaluru Area (11%)",
+          "Greater Delhi Area (8%)",
+          "Greater Hyderabad Area (6%)",
+          "San Francisco Bay Area (2%)"
+        ]
+      }
+    }
+  ]
 }

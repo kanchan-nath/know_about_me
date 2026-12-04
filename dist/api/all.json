@@ -60,7 +60,40 @@
     "availability": {
       "earliest_start_date": "Immediately",
       "sales_experience": "Built and monetized StudeQ (Razorpay study plans); no offline or campus sales beyond StudeQ."
-    }
+    },
+    "achievements": [
+      {
+        "title": "50K+ LinkedIn Impressions Milestone",
+        "date": "2026-12-04",
+        "period": "2025-10-31 to 2026-12-04 (400 days)",
+        "metrics": {
+          "impressions": 50534,
+          "growth_vs_prior_400_days": "+3,212%",
+          "out_of_network_discovery_pct": 77,
+          "total_followers": 952,
+          "new_followers_gained": 594,
+          "top_audience_companies": [
+            "Amazon (8%)",
+            "Microsoft (4%)",
+            "Apple (3%)",
+            "Google (2%)",
+            "Tata Consultancy Services (2%)",
+            "Flipkart (1%)"
+          ],
+          "top_audience_roles": [
+            "Software Engineer (33%)",
+            "Full Stack Engineer (3%)",
+            "Founder (2%)"
+          ],
+          "top_content_locations": [
+            "Greater Bengaluru Area (11%)",
+            "Greater Delhi Area (8%)",
+            "Greater Hyderabad Area (6%)",
+            "San Francisco Bay Area (2%)"
+          ]
+        }
+      }
+    ]
   },
   "skills": {
     "languages": [
@@ -1795,5 +1828,5 @@
       ]
     }
   ],
-  "weekly_updates": "# Weekly Progress & Current Focus\n\n> Author: Kanchan Nath\n> Last Updated: 2026-11-12\n\n## Week of: 2026-11-10 to 2026-11-17\n\n### \ud83c\udfaf Current Focus\n- Establishing unified \"know_about_me\" multi-agent context hub and MCP server.\n- Scaling StudeQ study app features and optimizing background queuing.\n- Exploring production AI agent integrations with Model Context Protocol (MCP) and custom tooling.\n\n### \ud83d\udee0\ufe0f What I Built & Shipped Recently\n- Architected and scaffolded `know_about_me` single-source-of-truth context engine for Claude, ChatGPT, Cursor, and Antigravity.\n- Deployed FastMCP server exposing structured profile, skills, projects, and weekly updates.\n- Configured automated GitHub Pages deployment for live REST/JSON endpoints.\n\n### \ud83d\udcda What I Am Learning & Exploring\n- Advanced LLM agent workflows, multi-agent orchestration, and context injection.\n- Zero-downtime microservices patterns and resilient queue processing.\n\n### \ud83d\udea7 Current Blockers / Open Questions\n- Finalizing custom GPT and Cursor MCP configurations with live GitHub endpoints."
+  "weekly_updates": "# Weekly Progress & Current Focus\n\n> Author: Kanchan Nath\n> Last Updated: 2026-12-04\n\n## Week of: 2026-11-30 to 2026-12-06\n\n### \ud83c\udfc6 Recent Milestone\n- Crossed **50,534 LinkedIn impressions** (+3,212% vs. prior 400 days, Oct 31, 2025 \u2013 Dec 4, 2026) with **77% out-of-network discovery**.\n- Grew LinkedIn audience by **+594 new followers** (from 358 to **952 total followers**), with peak monthly growth of **+164 followers** in March 2026 and **16,431 impressions** in September 2026.\n- Audience & content resonated strongly with Software Engineers across **Amazon, Microsoft, Apple, Google, TCS, Infosys, Flipkart**, and major tech hubs (**Bengaluru, Hyderabad, Delhi, Kolkata, Mumbai, Chennai, Pune, Seattle, San Francisco Bay Area**).\n\n## Week of: 2026-11-10 to 2026-11-17\n\n### \ud83c\udfaf Current Focus\n- Establishing unified \"know_about_me\" multi-agent context hub and MCP server.\n- Scaling StudeQ study app features and optimizing background queuing.\n- Exploring production AI agent integrations with Model Context Protocol (MCP) and custom tooling.\n\n### \ud83d\udee0\ufe0f What I Built & Shipped Recently\n- Architected and scaffolded `know_about_me` single-source-of-truth context engine for Claude, ChatGPT, Cursor, and Antigravity.\n- Deployed FastMCP server exposing structured profile, skills, projects, and weekly updates.\n- Configured automated GitHub Pages deployment for live REST/JSON endpoints.\n\n### \ud83d\udcda What I Am Learning & Exploring\n- Advanced LLM agent workflows, multi-agent orchestration, and context injection.\n- Zero-downtime microservices patterns and resilient queue processing.\n\n### \ud83d\udea7 Current Blockers / Open Questions\n- Finalizing custom GPT and Cursor MCP configurations with live GitHub endpoints."
 }
